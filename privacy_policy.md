@@ -1,7 +1,7 @@
 # Privacy Policy — MultiTools
 
-**Effective Date:** 2024-01-01
-**Last Updated:** 2024-01-01
+**Effective Date:** 2026-03-14
+**Last Updated:** 2026-03-14
 **Developer:** Senior Android Developer & UI/UX Designer
 **Package Name:** `com.alg.multitools`
 **Platform:** Android (Google Play)
